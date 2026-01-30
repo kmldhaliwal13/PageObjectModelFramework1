@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-25T16:27:40 EST" name="PageObjectModelFramework1" finished-at="2026-01-25T16:29:33 EST" duration-ms="112487">
+    <groups>
+    </groups>
+    <test started-at="2026-01-25T16:27:40 EST" name="testCases" finished-at="2026-01-25T16:29:33 EST" duration-ms="112487">
+      <class name="testCases.TestLoginPage">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:40 EST" name="setup" finished-at="2026-01-25T16:27:46 EST" duration-ms="6227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateLogoTitleTest()[pri:1, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:46 EST" name="validateLogoTitleTest" finished-at="2026-01-25T16:27:46 EST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLogoTitleTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:46 EST" name="teardown" finished-at="2026-01-25T16:27:47 EST" duration-ms="593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:47 EST" name="setup" finished-at="2026-01-25T16:27:53 EST" duration-ms="5785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateLogoImageTest()[pri:2, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:53 EST" name="validateLogoImageTest" finished-at="2026-01-25T16:27:53 EST" duration-ms="36" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLogoImageTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:53 EST" name="teardown" finished-at="2026-01-25T16:27:53 EST" duration-ms="592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:53 EST" name="setup" finished-at="2026-01-25T16:27:58 EST" duration-ms="4895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginPageTest()[pri:3, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:27:58 EST" name="loginPageTest" finished-at="2026-01-25T16:28:03 EST" duration-ms="4652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestLoginPage@3576ddc2]" started-at="2026-01-25T16:28:03 EST" name="teardown" finished-at="2026-01-25T16:28:04 EST" duration-ms="680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TestLoginPage -->
+      <class name="testCases.TestHomePage">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:04 EST" name="SetUp" finished-at="2026-01-25T16:28:13 EST" duration-ms="9044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="VerifyHomePageTitleTest()[pri:1, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:13 EST" name="VerifyHomePageTitleTest" finished-at="2026-01-25T16:28:13 EST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyHomePageTitleTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:13 EST" name="teardown" finished-at="2026-01-25T16:28:13 EST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:13 EST" name="SetUp" finished-at="2026-01-25T16:28:22 EST" duration-ms="9032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="VerifyUserNameTest()[pri:2, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:22 EST" name="VerifyUserNameTest" finished-at="2026-01-25T16:28:22 EST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyUserNameTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:22 EST" name="teardown" finished-at="2026-01-25T16:28:23 EST" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:23 EST" name="SetUp" finished-at="2026-01-25T16:28:32 EST" duration-ms="9204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="VerifyContactsLinkTest()[pri:3, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:32 EST" name="VerifyContactsLinkTest" finished-at="2026-01-25T16:28:33 EST" duration-ms="729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyContactsLinkTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestHomePage@7ba8c737]" started-at="2026-01-25T16:28:33 EST" name="teardown" finished-at="2026-01-25T16:28:34 EST" duration-ms="704" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TestHomePage -->
+      <class name="testCases.TestContactPage">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:28:34 EST" name="SetUp" finished-at="2026-01-25T16:28:44 EST" duration-ms="10122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="VerifyContactsPageTitleTest()[pri:1, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:28:44 EST" name="VerifyContactsPageTitleTest" finished-at="2026-01-25T16:28:44 EST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyContactsPageTitleTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:28:44 EST" name="teardown" finished-at="2026-01-25T16:28:44 EST" duration-ms="687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:28:44 EST" name="SetUp" finished-at="2026-01-25T16:28:55 EST" duration-ms="10183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="VerifySelectContactTest()[pri:2, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:28:55 EST" name="VerifySelectContactTest" finished-at="2026-01-25T16:28:55 EST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySelectContactTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:28:55 EST" name="teardown" finished-at="2026-01-25T16:28:55 EST" duration-ms="721" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:28:57 EST" name="SetUp" finished-at="2026-01-25T16:29:07 EST" duration-ms="10188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="ValidateCreateNewTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:07 EST" name="ValidateCreateNewTest" data-provider="getCRMTestData" finished-at="2026-01-25T16:29:08 EST" duration-ms="1230" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Mr.]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Ryan]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Peter]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Apple]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateCreateNewTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:08 EST" name="teardown" finished-at="2026-01-25T16:29:09 EST" duration-ms="697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:09 EST" name="SetUp" finished-at="2026-01-25T16:29:19 EST" duration-ms="9821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="ValidateCreateNewTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:19 EST" name="ValidateCreateNewTest" data-provider="getCRMTestData" finished-at="2026-01-25T16:29:20 EST" duration-ms="1170" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Dr.]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sunil]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kumar]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Google]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateCreateNewTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:20 EST" name="teardown" finished-at="2026-01-25T16:29:21 EST" duration-ms="688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:21 EST" name="SetUp" finished-at="2026-01-25T16:29:31 EST" duration-ms="9838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="ValidateCreateNewTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:31 EST" name="ValidateCreateNewTest" data-provider="getCRMTestData" finished-at="2026-01-25T16:29:32 EST" duration-ms="1292" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Mrs.]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Riya]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Sharma]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Microsoft]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateCreateNewTest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TestContactPage@1890516e]" started-at="2026-01-25T16:29:32 EST" name="teardown" finished-at="2026-01-25T16:29:33 EST" duration-ms="698" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TestContactPage -->
+    </test> <!-- testCases -->
+  </suite> <!-- PageObjectModelFramework1 -->
+</testng-results>
